@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FocusFlow - Smart Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h1>FocusFlow</h1>
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <button onclick="openApp()">Open Planner</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>AI-Based Smart Study Planner</h2>
+        <p>Manage time. Reduce stress. Improve focus.</p>
+        <button onclick="openApp()">Get Started</button>
+    </section>
+
+    <!-- Features -->
+    <section id="features">
+        <h2>Key Features</h2>
+        <div class="features-container">
+            <div class="card">
+                <h3>Smart Planner</h3>
+                <p>Create daily & weekly study schedules.</p>
+            </div>
+            <div class="card">
+                <h3>Pomodoro Timer</h3>
+                <p>25-minute focus sessions to boost productivity.</p>
+            </div>
+            <div class="card">
+                <h3>Mood Tracking</h3>
+                <p>Track stress & emotional well-being.</p>
+            </div>
+            <div class="card">
+                <h3>Progress Dashboard</h3>
+                <p>Monitor goals and study consistency.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planner Section -->
+    <section id="planner" class="hidden">
+        <h2>Your Study Planner</h2>
+
+        <input type="text" id="taskInput" placeholder="Enter study task">
+        <button onclick="addTask()">Add Task</button>
+
+        <ul id="taskList"></ul>
+
+        <h3>Pomodoro Timer</h3>
+        <p id="timer">25:00</p>
+        <button onclick="startTimer()">Start</button>
+        <button onclick="resetTimer()">Reset</button>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About FocusFlow</h2>
+        <p>
+            FocusFlow helps students stay organized with AI-powered planning,
+            reminders, mood tracking, and goal management.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 FocusFlow | Built by Sri Sairam Engineering College Team</p>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
